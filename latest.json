@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/MarketInsight",
   "source_sha": "b38b868b5ccbb09ea93da1351b31d6dc4efdca59",
-  "berlin_date": "2026-12-05",
-  "run_id": "47557731637",
+  "berlin_date": "2026-12-12",
+  "run_id": "48928079793",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 37
       },
-      "evidence_sha256": "ed33391ac0a2f305784829378e240aa3987e121a321d45cace33787236b298ba"
+      "evidence_sha256": "a1abf47d00d8ddb4f7974d2b58bcb34e035c4d56c7ce673b236ac466e0b4accb"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 9
       },
-      "evidence_sha256": "868aa15902bb72bf2c1d41c06d996da8a798fe2cb284150714137bc2ee299fd6"
+      "evidence_sha256": "d8a46d51029b2174d344facb69707565b04129680ef264c5010382eed74974f3"
     }
   ],
   "model": {
@@ -70,10 +70,10 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 21.628571608,
-    "cpu_process_seconds": 21.749867137,
-    "journey_p95_ms": 22.0,
-    "journey_p99_ms": 25.999999999999996,
+    "duration_seconds": 18.051970939,
+    "cpu_process_seconds": 18.10973079,
+    "journey_p95_ms": 18.000000000000004,
+    "journey_p99_ms": 22.0,
     "http_request_count": null,
     "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
     "passed": true
@@ -105,8 +105,8 @@
     "response_bytes": 357
   },
   "detail": "The function already handles the case where `report.history` is empty by checking if it is not empty before accessing its first element.",
-  "duration_seconds": 411.980565189,
-  "generated_at_utc": "2026-12-05T19:14:42.099869+00:00",
-  "published_at_utc": "2026-12-05T19:14:58.883398+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/MarketInsight/actions/runs/47557731637"
+  "duration_seconds": 359.614038931,
+  "generated_at_utc": "2026-12-12T04:04:40.849970+00:00",
+  "published_at_utc": "2026-12-12T04:04:57.183139+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/MarketInsight/actions/runs/48928079793"
 }
